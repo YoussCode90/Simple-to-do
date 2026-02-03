@@ -13,7 +13,6 @@ body {
   background: #21cfc9;
 }
 
-/* Wrapper */
 .main-container {
   width: 100%;
   padding: 1rem;
@@ -21,7 +20,6 @@ body {
   justify-content: center;
 }
 
-/* Card */
 .sub-container {
   width: 100%;
   max-width: 650px;
@@ -39,12 +37,6 @@ h1 {
   color: #21cfc9;
 }
 
-/* Lijst */
-form p {
-  margin-bottom: 0.25rem;
-}
-
-/* Form */
 form {
   display: flex;
   flex-direction: column;
@@ -63,7 +55,6 @@ form {
   border-color: #4a90e2;
 }
 
-/* Button */
 input[type="submit"] {
   padding: 0.75rem;
   border-radius: 10px;
@@ -76,4 +67,32 @@ input[type="submit"] {
 
 input[type="submit"]:hover {
   background: #0f8581;
+}
+
+.boodschap-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.boodschap-item p {
+  margin: 0;
+}
+
+.deleteBtn {
+  font-size: 0.9rem;
+  border: 1px solid #21cfc9;
+  padding: 3px 8px;
+  background-color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.deleteBtn:hover {
+  background-color: #21cfc9;
+  color: white;
+  border-color: #21cfc9;
 }
